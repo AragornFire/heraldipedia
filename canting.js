@@ -2,7 +2,7 @@ const wall = document.getElementById("wall");
 wall.style.width = '85vh';
 
 async function getdata () {
-	const metadata = await fetch("/canting.json").then(r => r.json());
+	const metadata = await fetch("/heraldipedia/canting.json").then(r => r.json());
 	return metadata;
 }
 
@@ -14,7 +14,7 @@ metadata.data.forEach((item) => {
 	const brick = document.createElement("div");
 
 	const img = document.createElement("img");
-	img.src = `/src/canting/${item.href}`;
+	img.src = `/heraldipedia/src/canting/${item.href}`;
 	img.style.width = '100%';
 	brick.appendChild(img);
 
