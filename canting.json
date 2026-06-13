@@ -2,103 +2,178 @@
 	"data": [
 		{
 			"href":"hancock.jpeg",
-			"title":"Hancock"
+			"title":"Hancock",
+			"description":"Han -> hand, cock -> chicken",
+			"tags": ["direct"],
+			"multiple": true
 		},
 		{
 			"href":"hensbroek.jpeg",
-			"title":"Hensbroek"
+			"title":"Hensbroek",
+			"description":"Hens -> hen, broek -> pants",
+			"tags": ["soundalike"],
+			"multiple": true
 		},
 		{
 			"href":"maitland.jpeg",
-			"title":"Maitland"
+			"title":"Maitland",
+			"description":"Originally Mautalant, sounding like 'mutilate'",
+			"tags": ["soundalike"],
+			"multiple": false
 		},
 		{
 			"href":"montagu.jpeg",
-			"title":"Montagu"
+			"title":"Montagu",
+			"description":"Mont -> mountain, acu -> sharp",
+			"tags": ["allusive"],
+			"multiple": false
 		},
 		{
 			"href":"munich.jpeg",
-			"title":"Munich"
+			"title":"Munich",
+			"description":"München -> Mönch",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"nattochdag.jpeg",
-			"title":"Natt och Dag"
+			"title":"Natt och Dag",
+			"description":"Day on the top, night on the bottom",
+			"tags": ["direct"],
+			"multiple": true
 		},
 		{
 			"href":"goiter.jpg",
-			"title":"Kropfner"
+			"title":"Kropfner",
+			"description":"Goiter in German is Kropf",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"hahn.jpg",
-			"title":"Hahn"
+			"title":"Hahn",
+			"description":"Hen in German is Hahn",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"ohringen.jpg",
-			"title":"Ohringen"
+			"title":"Ohringen",
+			"description":"Ears in German is Ohren",
+			"tags": ["soundalike"],
+			"multiple": false
 		},
 		{
 			"href":"shakespeare.jpg",
-			"title":"Shakespeare"
+			"title":"Shakespeare",
+			"description":"There's literally a spear",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"spielberg.jpg",
-			"title":"Spielberg"
+			"title":"Spielberg",
+			"description":"Means game mountain in German",
+			"tags": ["direct", "allusive"],
+			"multiple": true
 		},
 		{
 			"href":"trolle.jpg",
-			"title":"Trolle"
+			"title":"Trolle",
+			"description":"There's a troll",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"wurmbrand.jpg",
-			"title":"Wurmbrand"
+			"title":"Wurmbrand",
+			"description":"Beast looks like a lindworm and holds a firebrand",
+			"tags": ["direct"],
+			"multiple": true
 		},
 		{
 			"href":"bimbi.png",
-			"title":"Bimbi"
+			"title":"Bimbi",
+			"description":"A way to say children in Italian is bimbi",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"bologna.png",
-			"title":"Bologna"
+			"title":"Bologna",
+			"description":"Shows a cityscape, like the city of Bologna",
+			"tags": ["allusive"],
+			"multiple": false
 		},
 		{
 			"href":"cippolini.png",
-			"title":"Cippolini"
+			"title":"Cippolini",
+			"description":"Cippolini is an Italian term for small onions",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"durer.png",
-			"title":"Durer"
+			"title":"Durer",
+			"description":"Name comes from Hungarian word for 'doormaker'",
+			"tags": ["allusive"],
+			"multiple": false
 		},
 		{
 			"href":"hupp.png",
-			"title":"Hupp"
+			"title":"Hupp",
+			"description":"Includes a Hoopoe bird",
+			"tags": ["soundalike"],
+			"multiple": false
 		},
 		{
 			"href":"myrskyla.png",
-			"title":"Myrskyla"
+			"title":"Myrskyla",
+			"description":"Means 'Stormville' and shows a tree falling as if from strong winds",
+			"tags": ["allusive"],
+			"multiple": false
 		},
 		{
 			"href":"oxford.png",
-			"title":"Oxford"
+			"title":"Oxford",
+			"description":"Shows and ox and a ford",
+			"tags": ["direct"],
+			"multiple": true
 		},
 		{
 			"href":"panichi.png",
-			"title":"Panichi"
+			"title":"Panichi",
+			"description":"Millet in Italian in Panichi",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"pappacodi.png",
-			"title":"Pappacodi"
+			"title":"Pappacodi",
+			"description":"Sounds like 'baby food tail' in Italian",
+			"tags": ["direct", "allusive"],
+			"multiple": true
 		},
 		{
 			"href":"sardinha.png",
-			"title":"Sardinha"
+			"title":"Sardinha",
+			"description":"Sardinha is Portuguese for sardine",
+			"tags": ["direct"],
+			"multiple": false
 		},
 		{
 			"href":"taxis.png",
-			"title":"Taxis"
+			"title":"Taxis",
+			"description":"Badger in Italian is tasso and Latin is taxus",
+			"tags": ["soundalike"],
+			"multiple": false
 		},
 		{
 			"href":"wurstisen.png",
-			"title":"Wurstisen"
+			"title":"Wurstisen",
+			"description":"Means sausage-eating, shares a name with a Protestant holiday",
+			"tags": ["direct", "allusive"],
+			"multiple": true
 		}
 	]
 }
